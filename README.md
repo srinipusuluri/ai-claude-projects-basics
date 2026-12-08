@@ -12,7 +12,7 @@ A student-friendly portal of **25 mini projects** that teach you how to use Clau
 
 The whole portal is a single self-contained `index.html` page. Open it in any browser, or view it online:
 
-👉 **https://srinipusuluri.github.io/claude_25_mini_projects_portal-/**
+👉 **https://srinipusuluri.github.io/ai-claude-projects-basics/**
 
 Each project card includes:
 - 🎯 A clear goal
@@ -107,7 +107,7 @@ The portal also has a project filter by experience and a light/dark theme toggle
 ## 🗂️ Repository structure
 
 ```
-claude_25_mini_projects_portal-/
+ai-claude-projects-basics/
 ├── index.html   # The complete portal (projects, prompts, guides, Python code)
 └── README.md
 ```
